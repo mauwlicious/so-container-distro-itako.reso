@@ -1,4 +1,4 @@
-# Skrip Pertama Kali Login 
+#Skrip Pertama Kali Login 
 mkdir -p /usr/local/bin /etc/skel/.config/autostart
 cat << 'EOF' > /usr/local/bin/first-login.sh
 #!/bin/bash
@@ -17,5 +17,5 @@ Exec=/usr/local/bin/first-login.sh
 X-GNOME-Autostart-enabled=true
 EOF
 
-# Bangun ulang initramfs agar logo boot ikut masuk
+#Bangun ulang initramfs agar logo boot ikut masuk
 update-initramfs -u -k all
