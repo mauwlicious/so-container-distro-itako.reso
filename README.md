@@ -3,7 +3,7 @@
 Distro Linux kustom berbasis **Ubuntu Desktop (`amd64`)** dengan lingkungan desktop ringan **XFCE** dan **LightDM**, yang dirancang khusus sebagai sistem operasi siap pakai bagi **pengembang aplikasi berbasis container (*Container Developer*)**.
 
 > **Proyek Kelompok Mata Kuliah Sistem Operasi (SO)**  
-> **Topik:** Kelompok 5 — Distro Pengembang Container  
+> **Topik:** Kelompok 4 — Topik 5 Distro Pengembang Container  
 > **Tahap:** Tahap 1 (Kustomisasi Distro & Pembuatan ISO)
 
 ---
