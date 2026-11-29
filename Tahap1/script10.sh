@@ -1,3 +1,9 @@
+# Bahasa dan Zona Waktu Bawaan
+ln -sf /usr/share/zoneinfo/Asia/Makassar /etc/localtime
+echo "Asia/Makassar" > /etc/timezone
+locale-gen en_US.UTF-8 id_ID.UTF-8
+update-locale LANG=en_US.UTF-8
+
 #Skrip Pertama Kali Login 
 mkdir -p /usr/local/bin /etc/skel/.config/autostart
 cat << 'EOF' > /usr/local/bin/first-login.sh
