@@ -1,0 +1,4 @@
+cat > external.desc << 'EOF'
+name: CONTAINER
+desc: Host container mini Kelompok 5
+EOF
