@@ -1,0 +1,3 @@
+cat > Config.in << 'EOF'
+# Baris source devinfo-ns akan diaktifkan nanti pada Bagian 6.3
+EOF
