@@ -1,1 +1,1 @@
-# Baris source devinfo-ns akan diaktifkan nanti pada Bagian 6.3
+source "$BR2_EXTERNAL_CONTAINER_PATH/package/devinfo-ns/Config.in"

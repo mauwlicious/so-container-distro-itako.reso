@@ -1,0 +1,9 @@
+config BR2_PACKAGE_DEVINFO_NS
+	bool "devinfo-ns"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Character device /dev/itakoreso yang menampilkan info namespace
+	  dan cgroup suatu proses. Kelompok 5.
+
+comment "devinfo-ns needs a Linux kernel to be built"
+	depends on !BR2_LINUX_KERNEL
