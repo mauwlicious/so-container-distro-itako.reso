@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$1" in
+   start)
+     cd /opt/bundle || exit 0
+     [ -f config.json ] || runc spec
+     echo "[S99] Host container siap. TOKEN: <0810>" | tee /var/log/container-ready.log
+     echo "[S99] Coba: cd /opt/bundle && runc run demo"
+     ;;
+esac

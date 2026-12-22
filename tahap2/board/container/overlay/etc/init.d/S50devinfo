@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$1" in
+    start)
+        modprobe devinfo_ns 2>/dev/null || insmod "/lib/modules/$(uname -r)/extra/devinfo_ns.ko"
+        ;;
+    stop)
+        rmmod devinfo_ns
+        ;;
+esac
